@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minha Página Pessoal</title>
+
+    <!-- CSS -->
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f8ff; /* cor suave */
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #4CAF50; /* cor do título */
+        }
+
+        p {
+            font-size: 1.2rem;
+            text-align: justify;
+        }
+
+        ul {
+            line-height: 1.8em; /* espaçamento maior */
+        }
+
+        img {
+            border-radius: 10px; /* bordas arredondadas */
+            width: 200px;
+            height: auto;
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 50%;
+            margin: 20px auto;
+        }
+
+        table, th, td {
+            border: 1px solid #999;
+        }
+
+        td {
+            text-align: center;
+            padding: 10px;
+        }
+
+        a {
+            color: #2196F3;
+            text-decoration: none;
+        }
+
+        a:hover {
+            color: #0b7dda;
+        }
+
+        button {
+            margin-top: 10px;
+            padding: 10px 15px;
+            font-size: 1rem;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #45a049;
+        }
+
+        #mensagem {
+            margin-top: 15px;
+            font-weight: bold;
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Título -->
+    <h1>Jhonata Guerra</h1>
+
+    <!-- Parágrafo -->
+    <p>
+        Meu nome é Jhonata, tenho 23 anos, moro em Matão SP e sou apaixonado por tecnologia,
+        viagens e pescaria. Minha paixao por pesca e por viagens me permitem conhecer lugares novos.
+    </p>
+
+    <!-- Botão e mensagem -->
+    <button onclick="mostrarMensagem()">Clique para ver uma mensagem!</button>
+    <div id="mensagem"></div>
+
+    <!-- Lista de hobbies -->
+    <h2>Meus Hobbies</h2>
+    <ul>
+        <li>Pescar</li>
+        <li>Viajar</li>
+        <li>Andar de moto</li>
+    </ul>
+
+    <!-- Imagem de um hobby -->
+    <img src="https://www.cronista.com/files/image/454/454915/6244a4258f8a2_950_534!.jpg?s=0d66905ba143a4806ba7b7ced81a4261&d=1648671439" alt="Pescando">
+
+
+    <!-- Tabela de países -->
+    <h2>Países que gostaria de visitar</h2>
+    <table>
+        <tr>
+            <td>Japão</td>
+            <td><img src="https://flagcdn.com/w320/jp.png" alt="Japão" width="100"></td>
+        </tr>
+        <tr>
+            <td>Itália</td>
+            <td><img src="https://flagcdn.com/w320/it.png" alt="Itália" width="100"></td>
+        </tr>
+        <tr>
+            <td>Canadá</td>
+            <td><img src="https://flagcdn.com/w320/ca.png" alt="Canadá" width="100"></td>
+        </tr>
+    </table>
+
+    <!-- Link -->
+    <p>Visite meu site favorito: <a href="https://www.nationalgeographic.com" target="_blank">National Geographic</a></p>
+
+    <!-- JavaScript -->
+    <script>
+        function mostrarMensagem() {
+            document.getElementById("mensagem").textContent = "Acredite em si mesmo e tudo será possível!";
+        }
+    </script>
+
+</body>
+</html> 
